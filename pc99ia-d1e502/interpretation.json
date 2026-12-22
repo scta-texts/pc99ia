@@ -1,0 +1,60 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-22T18:11:17Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "81daae03a33f682414ade0223e25b1d3abf4c6c8",
+    "generation_method": "hierarchical",
+    "source_file": "cod-B8bqqq_pc99ia-d1e502.xml"
+  },
+  "pc99ia-d1e502": {
+    "summary": "Cortese's first distinction, on theology, surveys the usual scholastic questions in classical Latin. He reconciles the opinions on its subject, treats the articles of faith as principles against Auriol, makes theology a science subordinate to revelation and the most certain in itself, and holds that it is chiefly contemplative.",
+    "claims": [
+      "The articles of faith are principles of theology.",
+      "Theology is a subordinate science that draws its principles from revelation.",
+      "Theology is chiefly contemplative."
+    ],
+    "concepts": [
+      "subject of theology",
+      "articles of faith",
+      "subordinate science",
+      "certitude",
+      "practical and speculative science"
+    ],
+    "_metadata": {
+      "level": "distinction",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "pc99ia-d1e502-d1e114"
+      ]
+    }
+  },
+  "pc99ia-d1e502-d1e114": {
+    "summary": "Cortese reviews in humanist Latin the scholastic questions about theology. On its subject he sets Aquinas (God) against Peter Auriol, Alfonso of Toledo, Landulf, James of Viterbo, Garro and Thomas of Strasbourg, and proposes three kinds of subject: God as source, Christ as whole and sacred things as the universal field. On whether the articles of faith are principles or conclusions, he yields only a little to Auriol: no science proves its principles, but one can illustrate and defend them, so that the articles count as principles. Theology is a science of the kind that draws its principles from a higher one, here the light of revelation given by God and the saints. It surpasses all the others by its subject, is wiser than metaphysics, exists for its own sake, and is most certain in itself, though our minds, which depend on images, find mathematics more certain. On whether it is practical or contemplative, after listing the parties and Giles of Rome's view that it is affective, he holds that it is partly each but chiefly contemplative, because its end is the contemplation of the first truth in heaven.",
+    "claims": [
+      "God, Christ and sacred things are each the subject of theology in a different sense.",
+      "The articles of faith are principles of theology and not conclusions, though theology can illustrate and defend them.",
+      "Theology is a subordinate science that draws its principles from revelation.",
+      "Theology is most certain in itself, though not to our intellect.",
+      "Theology is both practical and contemplative, but chiefly contemplative."
+    ],
+    "concepts": [
+      "subject of theology",
+      "articles of faith",
+      "principles of theology",
+      "subordinate science",
+      "revelation",
+      "certitude",
+      "wisdom",
+      "practical and speculative science",
+      "contemplation"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  }
+}

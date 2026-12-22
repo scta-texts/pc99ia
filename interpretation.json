@@ -7,7 +7,7 @@
     "prompt_version": "interpretation-ancestors-v1",
     "source_commit": "81daae03a33f682414ade0223e25b1d3abf4c6c8",
     "generation_method": "hierarchical",
-    "scope": "Ancestor entries for Book III and the whole work, resting on Book III d.7 only. Books I, II and IV have no interpreted items.",
+    "scope": "Ancestor entries for Book I, Book III and the whole work, resting on Book I d.1 and Book III d.7 only. Books II and IV have no interpreted items.",
     "source_structure": "/scta-projectfiles/pc99ia.xml",
     "structure_commit": "fb833862807bf336ea197e65c462266e40d14772"
   },
@@ -36,12 +36,17 @@
     }
   },
   "pc99ia": {
-    "summary": "Partial summary of Paolo Cortese's commentary on the Sentences, resting on a single distinction, Book III d. 7 on the theological virtues. The general preface and Books I, II and IV are not covered at all. That distinction covers faith, hope and charity and related moral questions rapidly in one continuous text, holding that faith is God's gift and necessary for salvation.",
+    "summary": "Partial summary of Paolo Cortese's commentary on the Sentences, resting on Book I d. 1, on theology, and Book III d. 7, on the theological virtues. The general preface and Books II and IV are not covered at all. Both are continuous surveys of scholastic questions in humanist Latin. Theology takes its principles from revelation and is chiefly contemplative; faith is God's gift and necessary for salvation, and charity is infused.",
     "claims": [
+      "The articles of faith are principles of theology (Book 1 d. 1).",
+      "Theology is a subordinate science that draws its principles from revelation (Book 1 d. 1).",
+      "Theology is chiefly contemplative (Book 1 d. 1).",
       "Faith is given by God and is necessary for salvation (Book 3 d. 7).",
       "Charity is infused by God and lost through mortal sin (Book 3 d. 7)."
     ],
     "concepts": [
+      "theology as a science",
+      "articles of faith",
       "theological virtues",
       "necessity of faith for salvation",
       "charity"
@@ -50,10 +55,40 @@
       "level": "work",
       "generation_method": "descendant_summaries",
       "input_ids": [
+        "pc99ia-d1e112",
         "pc99ia-d1e622"
       ],
       "partial": true,
-      "coverage": "1 of 5 direct children have interpretations"
+      "coverage": "2 of 5 direct children have interpretations",
+      "model": "claude-opus-5-6",
+      "generated_at": "2026-12-22T18:35:00Z",
+      "source_commit": "81daae03a33f682414ade0223e25b1d3abf4c6c8"
+    }
+  },
+  "pc99ia-d1e112": {
+    "summary": "Partial summary of Book I, resting on its first distinction alone, on theology; it says nothing of the preface or the other distinctions. Cortese reconciles the scholastic opinions on the subject of theology, defends the articles of faith as its principles against Auriol, and makes it a science that takes its principles from revelation, most certain in itself and chiefly contemplative.",
+    "claims": [
+      "The articles of faith are principles of theology (Book 1 d. 1).",
+      "Theology is a subordinate science that draws its principles from revelation (Book 1 d. 1).",
+      "Theology is chiefly contemplative (Book 1 d. 1)."
+    ],
+    "concepts": [
+      "subject of theology",
+      "articles of faith",
+      "subordinate science",
+      "practical and speculative science"
+    ],
+    "_metadata": {
+      "level": "book",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "pc99ia-d1e502"
+      ],
+      "partial": true,
+      "coverage": "1 of 10 direct children have interpretations",
+      "model": "claude-opus-5-6",
+      "generated_at": "2026-12-22T18:35:00Z",
+      "source_commit": "81daae03a33f682414ade0223e25b1d3abf4c6c8"
     }
   }
 }

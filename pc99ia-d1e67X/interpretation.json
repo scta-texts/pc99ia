@@ -1,0 +1,70 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-22T13:03:38Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "81daae03a33f682414ade0223e25b1d3abf4c6c8",
+    "generation_method": "hierarchical",
+    "source_file": "cod-B8bqqq_pc99ia-d1e67X.xml"
+  },
+  "pc99ia-d1e67X": {
+    "summary": "Cortese's distinction 7 (his own numbering) on the theological virtues, transcribed as a single paragraph. Faith is given by God and necessary for salvation, even for some truths within the reach of reason; heretics who persist are to be excommunicated and put to death. Hope is defended as a theological virtue with Aquinas. Charity is infused, can increase and be lost, and has an order. Matters connected with charity follow: peace and just war, almsgiving, fraternal correction, and the gifts of the Spirit.",
+    "claims": [
+      "Faith is given by God and is necessary for salvation.",
+      "Hope is a theological virtue because God is its principal object.",
+      "Charity is infused by God, can increase, and is lost through mortal sin.",
+      "A just war requires the authority of a prince, a just cause and a right intention."
+    ],
+    "concepts": [
+      "theological virtues",
+      "necessity of faith for salvation",
+      "heresy",
+      "hope",
+      "charity",
+      "just war",
+      "almsgiving"
+    ],
+    "_metadata": {
+      "level": "distinction",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "pc99ia-d1e67X-d1e114"
+      ]
+    }
+  },
+  "pc99ia-d1e67X-d1e114": {
+    "summary": "Cortese's whole seventh distinction, in one paragraph of humanist Latin, on the theological virtues and matters that follow from charity. Faith both proposes what is to be believed and calls for assent to it. It comes from God, who reveals some things directly to prophets and apostles and others through preachers, and it is necessary because happiness lies in seeing God, which people can reach only if God teaches them. It must also cover some truths open to reason, such as God's existence, so that they may be known early, by all, and without the error and disagreement of the philosophers. Those who depart from faith are either complete unbelievers or heretics, who confess Christ but reject defined doctrine; heretics are given time to repent and, if obstinate, are excommunicated and handed over to be burned. Hope is shown, with Aquinas and against those who call it a moral virtue, to be theological because God is its principal object; the blessed and the damned lack it, while the living and those in purgatory have it. Charity is infused, can grow and is lost by mortal sin, and it has an order: more is owed to a parent by reason of origin, but more love to a child by reason of closeness, and more to a father than to a mother. Short treatments follow of peace and just war (authority, cause and intention), the seven corporal works of mercy and what may not be given as alms, fraternal correction, and the gifts of the Spirit.",
+    "claims": [
+      "Faith is given by God and is necessary for salvation, because the vision of God can be reached only through God's teaching.",
+      "Faith must cover even some truths that reason can reach, so that they are known early, by everyone and without error.",
+      "Heretics confess Christ but reject defined doctrine; if obstinate they are to be excommunicated and put to death.",
+      "Hope is a theological virtue because God is its principal object.",
+      "The blessed and the damned do not have hope; the living and the souls in purgatory do.",
+      "Charity is infused by God, can increase, and is lost through mortal sin.",
+      "A just war requires the authority of a prince, a just cause and a right intention.",
+      "Alms may not be given from goods acquired by theft, robbery or usury, which must be restored."
+    ],
+    "concepts": [
+      "theological virtues",
+      "necessity of faith for salvation",
+      "revelation",
+      "heresy",
+      "hope",
+      "charity",
+      "order of charity",
+      "just war",
+      "almsgiving",
+      "fraternal correction",
+      "gifts of the Holy Spirit"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "pc99ia-d1e67X"
+      ]
+    }
+  }
+}

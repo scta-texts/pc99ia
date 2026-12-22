@@ -1,0 +1,59 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation-ancestors.schema.json",
+    "generated_at": "2026-12-22T13:15:04Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-ancestors-v1",
+    "source_commit": "81daae03a33f682414ade0223e25b1d3abf4c6c8",
+    "generation_method": "hierarchical",
+    "scope": "Ancestor entries for Book III and the whole work, resting on Book III d.7 only. Books I, II and IV have no interpreted items.",
+    "source_structure": "/scta-projectfiles/pc99ia.xml",
+    "structure_commit": "fb833862807bf336ea197e65c462266e40d14772"
+  },
+  "pc99ia-d1e622": {
+    "summary": "Partial summary of Book III, resting on only one of its nine divisions, Cortese's distinction 7 on the theological virtues, which corresponds to the part of Lombard's Book III that begins at d. 23. It says nothing of the other distinctions. Faith is given by God and necessary for salvation, even for some truths that reason can reach; hope is a theological virtue because God is its principal object; and charity is infused, can grow and is lost by mortal sin. Peace and just war, almsgiving, fraternal correction and the gifts of the Spirit are treated in connection with charity.",
+    "claims": [
+      "Faith is given by God and is necessary for salvation (d. 7).",
+      "Hope is a theological virtue because God is its principal object (d. 7).",
+      "Charity is infused by God and lost through mortal sin (d. 7)."
+    ],
+    "concepts": [
+      "theological virtues",
+      "necessity of faith for salvation",
+      "hope",
+      "charity",
+      "just war"
+    ],
+    "_metadata": {
+      "level": "book",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "pc99ia-d1e67X"
+      ],
+      "partial": true,
+      "coverage": "1 of 9 direct children have interpretations"
+    }
+  },
+  "pc99ia": {
+    "summary": "Partial summary of Paolo Cortese's commentary on the Sentences, resting on a single distinction, Book III d. 7 on the theological virtues. The general preface and Books I, II and IV are not covered at all. That distinction covers faith, hope and charity and related moral questions rapidly in one continuous text, holding that faith is God's gift and necessary for salvation.",
+    "claims": [
+      "Faith is given by God and is necessary for salvation (Book 3 d. 7).",
+      "Charity is infused by God and lost through mortal sin (Book 3 d. 7)."
+    ],
+    "concepts": [
+      "theological virtues",
+      "necessity of faith for salvation",
+      "charity"
+    ],
+    "_metadata": {
+      "level": "work",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "pc99ia-d1e622"
+      ],
+      "partial": true,
+      "coverage": "1 of 5 direct children have interpretations"
+    }
+  }
+}

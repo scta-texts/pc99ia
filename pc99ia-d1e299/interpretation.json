@@ -1,0 +1,56 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-23T04:37:16Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "81daae03a33f682414ade0223e25b1d3abf4c6c8",
+    "generation_method": "hierarchical",
+    "source_file": "cod-B8bqqq_pc99ia-d1e299.xml"
+  },
+  "pc99ia-d1e299": {
+    "summary": "Cortese's second distinction gathers the whole doctrine of the angels into one continuous humanist essay. Angels were created together with bodies, are immaterial, have will without irascible or concupiscible appetite, are more numerous in species than bodies, see God without intermediary and guard human beings. On whether they are in place he sets Thomas's contact of power against Scotus's objection and the Paris condemnation and does not settle the matter expressly.",
+    "claims": [
+      "Angels were created together with the corporeal world.",
+      "Angels are free of matter by nature, though they sometimes assume bodies.",
+      "Angels act on human beings without an intermediary, which tells against removing them from every contact with place."
+    ],
+    "concepts": [
+      "angels",
+      "creation of angels",
+      "immateriality of angels",
+      "angelic place",
+      "guardian angels"
+    ],
+    "_metadata": {
+      "level": "distinction",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "pc99ia-d1e299-d1e114"
+      ]
+    }
+  },
+  "pc99ia-d1e299-d1e114": {
+    "summary": "A continuous treatment of the angels ('coelites') in humanist Latin, covering in one paragraph what Lombard spreads over dd. 2-11. Cortese sides with Basil and others that angels and bodies were made together, against Gregory Nazianzen, Jerome and Damascene, who put the angels first; he holds that angels are free of matter, since understanding is an immaterial function. On place he reports the dispute without a verdict of his own: denying angels any contact with place would open the way to heresy, because they act on human beings without intermediary; Thomas puts them in place only by a contact of power; Scotus objects that this is inconsistent and falls under the Paris condemnation, while Godfrey, and nearly also Henry and Giles, are said to take another view of Thomas. He then treats their will and natural love, their number (more species than there are of bodies), their immediate vision of God, their assumed bodies of condensed air, and their work as guardians, ending with a bare mention of their foreknowledge and orders.",
+    "claims": [
+      "Angels and the corporeal world were created together.",
+      "Angels are not composed of matter and form, because understanding is a function separate from all matter.",
+      "Angels act on human beings without an intermediary, so it is dangerous to deny them every contact with place or body.",
+      "Angels exceed corporeal things in the number of their species, and they differ from souls, which can be joined to a body and know by reasoning.",
+      "Angels can assume bodies of condensed air and sway the human imagination, but they do not determine the will."
+    ],
+    "concepts": [
+      "angels",
+      "creation of angels",
+      "angelic place",
+      "contact of power",
+      "Paris condemnation"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  }
+}
